@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShoeClean</title>
+  <meta name="description" content="ShoeClean: professional shoe cleaning,
+   smell-proofing, and fabric repair services for collectors and sneakerheads (ages 16–30).">
+</head>
+<body>
+
+  <header>
+    <div class="site-brand">
+      <h1>ShoeClean</h1>
+    </div>
+
+    <nav aria-label="Nav">
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="overview">
+      <h2>Overview</h2>
+      <p>
+        ShoeClean provides premium shoe cleaning, smell-proofing, and fabric repair services targeted at
+        collectors and designer-shoe owners aged 16–30. Our goal is to help you keep high-value footwear
+        looking and smelling like new so you can wear, store, or resell with confidence.
+      </p>
+
+      <dl>
+        <dt>Target audience</dt>
+        <dd>Sneakerheads, designer shoe owners, collectors, and anyone who wants professional shoe care.</dd>
+        <dt>Delivery</dt>
+        <dd>Drop-off or pick-up.</dd>
+      </dl>
+    </section>
+
+    <section id="services">
+      <h2>Services & Pricing</h2>
+
+      <article aria-labelledby="cleaning-title">
+        <h3 id="cleaning-title">Cleaning</h3>
+        <p>Deep cleaning process for leather, suede, canvas, and synthetic uppers, including sole restoration.</p>
+        <ul>
+          <li>Basic clean — $20</li>
+          <li>Deep clean & conditioning — $40</li>
+          <li>Premium restoration — $70+</li>
+        </ul>
+      </article>
+
+      <article aria-labelledby="smell-title">
+        <h3 id="smell-title">Smell-proofing</h3>
+        <p>Odor removal, anti-microbial treatment, and insole replacement recommendations.</p>
+        <ul>
+          <li>Odor removal treatment — $15</li>
+          <li>Anti-microbial coating — $10</li>
+          <li>Insole replacement — $18</li>
+        </ul>
+      </article>
+
+      <article aria-labelledby="repair-title">
+        <h3 id="repair-title">Fabric & Minor Repair</h3>
+        <p>Small fabric repairs, stitching, glue re-attach, and spot color correction.</p>
+        <ul>
+          <li>Minor stitching / glue: $25+</li>
+          <li>Patch & fabric repair: $35+</li>
+          <li>Color touch-up: $30+</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="examples">
+      <h2>Before & After Examples</h2>
+      <p>Below are sample images from past jobs.</p>
+
+      <figure>
+        <img src="before.png" alt="Before: Dirty sneaker">
+        <figcaption>Before</figcaption>
+      </figure>
+
+      <figure>
+        <img src="after.png" alt="After: Clean sneaker">
+        <figcaption>After</figcaption>
+      </figure>
+    </section>
+
+    <section id="reviews">
+      <h2>Reviews</h2>
+      <article>
+        <p>
+          "ShoeClean brought my OG Jordans back to life — impressed with the attention to detail. Quick turnaround and honest pricing." — Alex R.
+        </p>
+      </article>
+      <article>
+        <p>
+          "Great smell removal treatment. My pair felt brand new after their service." — Priya S.
+        </p>
+      </article>
+      <article>
+        <p>
+          "Reliable and easy drop-off — would recommend to anyone with designer sneakers." — Tyler M.
+        </p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact & Order Form</h2>
+      <p>Use this form to request a quote or schedule a service.</p>
+
+      <form id="contact-form" action="#" method="post">
+        <div>
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+
+        <div>
+          <label for="service">Requested service</label>
+          <select id="service" name="service" required>
+            <option value="cleaning">Cleaning</option>
+            <option value="smell">Smell-proofing</option>
+            <option value="repair">Fabric / Minor Repair</option>
+            <option value="combo">Combo package</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="shoe-name">Shoe make/model</label>
+          <input id="shoe-name" name="shoe-name" type="text" required placeholder="e.g. Nike Dunk Low 'Panda'">
+        </div>
+
+        <div>
+          <label for="message">Additional details</label>
+          <textarea id="message" name="message" rows="4" placeholder="Describe condition, stains, preferred deadline, etc."></textarea>
+        </div>
+
+        <div>
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2025</span> </p>
+  </footer>
+</body>
+</html>
